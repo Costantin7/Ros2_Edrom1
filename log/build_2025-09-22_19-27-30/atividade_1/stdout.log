@@ -1,0 +1,38 @@
+running egg_info
+creating ../../build/atividade_1/atividade_1.egg-info
+writing ../../build/atividade_1/atividade_1.egg-info/PKG-INFO
+writing dependency_links to ../../build/atividade_1/atividade_1.egg-info/dependency_links.txt
+writing entry points to ../../build/atividade_1/atividade_1.egg-info/entry_points.txt
+writing requirements to ../../build/atividade_1/atividade_1.egg-info/requires.txt
+writing top-level names to ../../build/atividade_1/atividade_1.egg-info/top_level.txt
+writing manifest file '../../build/atividade_1/atividade_1.egg-info/SOURCES.txt'
+reading manifest file '../../build/atividade_1/atividade_1.egg-info/SOURCES.txt'
+writing manifest file '../../build/atividade_1/atividade_1.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/cstn/ros2_edrom1/build/atividade_1/build
+creating /home/cstn/ros2_edrom1/build/atividade_1/build/lib
+creating /home/cstn/ros2_edrom1/build/atividade_1/build/lib/atividade_1
+copying atividade_1/__init__.py -> /home/cstn/ros2_edrom1/build/atividade_1/build/lib/atividade_1
+copying atividade_1/listener.py -> /home/cstn/ros2_edrom1/build/atividade_1/build/lib/atividade_1
+copying atividade_1/talker.py -> /home/cstn/ros2_edrom1/build/atividade_1/build/lib/atividade_1
+running install
+running install_lib
+creating /home/cstn/ros2_edrom1/install/atividade_1/lib/python3.10/site-packages/atividade_1
+copying /home/cstn/ros2_edrom1/build/atividade_1/build/lib/atividade_1/__init__.py -> /home/cstn/ros2_edrom1/install/atividade_1/lib/python3.10/site-packages/atividade_1
+copying /home/cstn/ros2_edrom1/build/atividade_1/build/lib/atividade_1/listener.py -> /home/cstn/ros2_edrom1/install/atividade_1/lib/python3.10/site-packages/atividade_1
+copying /home/cstn/ros2_edrom1/build/atividade_1/build/lib/atividade_1/talker.py -> /home/cstn/ros2_edrom1/install/atividade_1/lib/python3.10/site-packages/atividade_1
+byte-compiling /home/cstn/ros2_edrom1/install/atividade_1/lib/python3.10/site-packages/atividade_1/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/cstn/ros2_edrom1/install/atividade_1/lib/python3.10/site-packages/atividade_1/listener.py to listener.cpython-310.pyc
+byte-compiling /home/cstn/ros2_edrom1/install/atividade_1/lib/python3.10/site-packages/atividade_1/talker.py to talker.cpython-310.pyc
+running install_data
+creating /home/cstn/ros2_edrom1/install/atividade_1/share/ament_index
+creating /home/cstn/ros2_edrom1/install/atividade_1/share/ament_index/resource_index
+creating /home/cstn/ros2_edrom1/install/atividade_1/share/ament_index/resource_index/packages
+copying resource/atividade_1 -> /home/cstn/ros2_edrom1/install/atividade_1/share/ament_index/resource_index/packages
+copying package.xml -> /home/cstn/ros2_edrom1/install/atividade_1/share/atividade_1
+running install_egg_info
+Copying ../../build/atividade_1/atividade_1.egg-info to /home/cstn/ros2_edrom1/install/atividade_1/lib/python3.10/site-packages/atividade_1-0.0.0-py3.10.egg-info
+running install_scripts
+Installing talker_node script to /home/cstn/ros2_edrom1/install/atividade_1/lib/atividade_1
+writing list of installed files to '/home/cstn/ros2_edrom1/build/atividade_1/install.log'
